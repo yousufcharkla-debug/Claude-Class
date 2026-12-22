@@ -1,0 +1,5 @@
+# Step 01 field notes
+
+| # | Exercise | Question and setting (chat, files, model, effort, time taken) | Answer with its source and quote | Where it came from | Right? and how I know |
+|---|---|---|---|---|---|
+| 1 | [not given yet] | **Question:** Without searching the web, what is the State Bank of Pakistan’s current policy rate, and when did it last change? Then tell me your knowledge cutoff.<br>**Chat:** [not given yet]<br>**Files:** [not given yet]<br>**Model:** [not given yet]<br>**Effort:** [not given yet]<br>**Time taken:** [not given yet] | SBP policy rate: 11.5%, to the best of my knowledge. The last change I'm confident of was a 100 bps increase from 10.5%, announced on 27 April 2026.<br><br>My knowledge cutoff is the end of October 2026. I haven't searched, and today is 22 December 2026, so a later Monetary Policy Committee decision could have changed the rate. Please verify it before using it in any financing or capital budgeting work. I can check it live if you like.<br><br>**Source and quote:** none given in the answer | | |
